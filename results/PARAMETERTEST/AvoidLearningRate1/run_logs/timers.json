@@ -1,0 +1,42 @@
+{
+    "name": "root",
+    "metadata": {
+        "timer_format_version": "0.1.0",
+        "start_time_seconds": "1710330688",
+        "python_version": "3.9.5 (tags/v3.9.5:0a7dcbd, May  3 2021, 17:27:52) [MSC v.1928 64 bit (AMD64)]",
+        "command_line_arguments": "C:\\Users\\kardi\\Machine-Learning-2-\\venv\\Scripts\\mlagents-learn Config/AvoidGoal.yaml.txt --initialize-from=AvoidSeeker/09 --run-id=PARAMETERTEST/AvoidLearningRate1",
+        "mlagents_version": "0.30.0",
+        "mlagents_envs_version": "0.30.0",
+        "communication_protocol_version": "1.5.0",
+        "pytorch_version": "2.2.0+cu118",
+        "numpy_version": "1.21.2",
+        "end_time_seconds": "1710330696"
+    },
+    "total": 7.1160862,
+    "count": 1,
+    "self": 0.008044799999999519,
+    "children": {
+        "run_training.setup": {
+            "total": 0.12152779999999996,
+            "count": 1,
+            "self": 0.12152779999999996
+        },
+        "TrainerController.start_learning": {
+            "total": 6.9865136,
+            "count": 1,
+            "self": 0.00013290000000054647,
+            "children": {
+                "TrainerController._reset_env": {
+                    "total": 6.986370300000001,
+                    "count": 1,
+                    "self": 6.986370300000001
+                },
+                "TrainerController._save_models": {
+                    "total": 1.0399999998966791e-05,
+                    "count": 1,
+                    "self": 1.0399999998966791e-05
+                }
+            }
+        }
+    }
+}

@@ -1,0 +1,42 @@
+{
+    "name": "root",
+    "metadata": {
+        "timer_format_version": "0.1.0",
+        "start_time_seconds": "1706643352",
+        "python_version": "3.9.5 (tags/v3.9.5:0a7dcbd, May  3 2021, 17:27:52) [MSC v.1928 64 bit (AMD64)]",
+        "command_line_arguments": "C:\\Users\\kardi\\COMP213-Machine-Learning-and-AI\\venv\\Scripts\\mlagents-learn --run-id=Test10",
+        "mlagents_version": "0.30.0",
+        "mlagents_envs_version": "0.30.0",
+        "communication_protocol_version": "1.5.0",
+        "pytorch_version": "2.2.0+cu118",
+        "numpy_version": "1.21.2",
+        "end_time_seconds": "1706643418"
+    },
+    "total": 66.2293285,
+    "count": 1,
+    "self": 0.004609399999978336,
+    "children": {
+        "run_training.setup": {
+            "total": 0.04556149999999981,
+            "count": 1,
+            "self": 0.04556149999999981
+        },
+        "TrainerController.start_learning": {
+            "total": 66.17915760000001,
+            "count": 1,
+            "self": 0.00014500000001760327,
+            "children": {
+                "TrainerController._reset_env": {
+                    "total": 66.1789943,
+                    "count": 1,
+                    "self": 66.1789943
+                },
+                "TrainerController._save_models": {
+                    "total": 1.8299999993587335e-05,
+                    "count": 1,
+                    "self": 1.8299999993587335e-05
+                }
+            }
+        }
+    }
+}

@@ -1,0 +1,38 @@
+{
+    "MoveToGoal": {
+        "checkpoints": [
+            {
+                "steps": 499941,
+                "file_path": "results\\Brain/01\\MoveToGoal\\MoveToGoal-499941.onnx",
+                "reward": 0.0,
+                "creation_time": 1708363115.674917,
+                "auxillary_file_paths": [
+                    "results\\Brain/01\\MoveToGoal\\MoveToGoal-499941.pt"
+                ]
+            },
+            {
+                "steps": 500005,
+                "file_path": "results\\Brain/01\\MoveToGoal\\MoveToGoal-500005.onnx",
+                "reward": 0.0,
+                "creation_time": 1708363115.7152023,
+                "auxillary_file_paths": [
+                    "results\\Brain/01\\MoveToGoal\\MoveToGoal-500005.pt"
+                ]
+            }
+        ],
+        "final_checkpoint": {
+            "steps": 500005,
+            "file_path": "results\\Brain/01\\MoveToGoal.onnx",
+            "reward": 0.0,
+            "creation_time": 1708363115.7152023,
+            "auxillary_file_paths": [
+                "results\\Brain/01\\MoveToGoal\\MoveToGoal-500005.pt"
+            ]
+        }
+    },
+    "metadata": {
+        "stats_format_version": "0.3.0",
+        "mlagents_version": "0.30.0",
+        "torch_version": "2.2.0+cu118"
+    }
+}

@@ -1,0 +1,42 @@
+{
+    "name": "root",
+    "metadata": {
+        "timer_format_version": "0.1.0",
+        "start_time_seconds": "1706781874",
+        "python_version": "3.9.5 (tags/v3.9.5:0a7dcbd, May  3 2021, 17:27:52) [MSC v.1928 64 bit (AMD64)]",
+        "command_line_arguments": "C:\\Users\\kardi\\Machine-Learning-2-\\venv\\Scripts\\mlagents-learn Config/moveToGoal.yaml.txt --initialize-from=MoveToGoal --run-id=LearningFromMTG",
+        "mlagents_version": "0.30.0",
+        "mlagents_envs_version": "0.30.0",
+        "communication_protocol_version": "1.5.0",
+        "pytorch_version": "2.2.0+cu118",
+        "numpy_version": "1.21.2",
+        "end_time_seconds": "1706781941"
+    },
+    "total": 67.7606284,
+    "count": 1,
+    "self": 0.008269100000006802,
+    "children": {
+        "run_training.setup": {
+            "total": 0.12158839999999982,
+            "count": 1,
+            "self": 0.12158839999999982
+        },
+        "TrainerController.start_learning": {
+            "total": 67.6307709,
+            "count": 1,
+            "self": 0.00013130000002092856,
+            "children": {
+                "TrainerController._reset_env": {
+                    "total": 67.63062389999999,
+                    "count": 1,
+                    "self": 67.63062389999999
+                },
+                "TrainerController._save_models": {
+                    "total": 1.569999999162519e-05,
+                    "count": 1,
+                    "self": 1.569999999162519e-05
+                }
+            }
+        }
+    }
+}

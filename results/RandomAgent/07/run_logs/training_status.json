@@ -1,0 +1,47 @@
+{
+    "Random": {
+        "checkpoints": [
+            {
+                "steps": 39997,
+                "file_path": "results\\RandomAgent/07\\Random\\Random-39997.onnx",
+                "reward": null,
+                "creation_time": 1710074814.6641924,
+                "auxillary_file_paths": [
+                    "results\\RandomAgent/07\\Random\\Random-39997.pt"
+                ]
+            },
+            {
+                "steps": 49974,
+                "file_path": "results\\RandomAgent/07\\Random\\Random-49974.onnx",
+                "reward": null,
+                "creation_time": 1710074828.54964,
+                "auxillary_file_paths": [
+                    "results\\RandomAgent/07\\Random\\Random-49974.pt"
+                ]
+            },
+            {
+                "steps": 50102,
+                "file_path": "results\\RandomAgent/07\\Random\\Random-50102.onnx",
+                "reward": null,
+                "creation_time": 1710074828.6089764,
+                "auxillary_file_paths": [
+                    "results\\RandomAgent/07\\Random\\Random-50102.pt"
+                ]
+            }
+        ],
+        "final_checkpoint": {
+            "steps": 50102,
+            "file_path": "results\\RandomAgent/07\\Random.onnx",
+            "reward": null,
+            "creation_time": 1710074828.6089764,
+            "auxillary_file_paths": [
+                "results\\RandomAgent/07\\Random\\Random-50102.pt"
+            ]
+        }
+    },
+    "metadata": {
+        "stats_format_version": "0.3.0",
+        "mlagents_version": "0.30.0",
+        "torch_version": "2.2.0+cu118"
+    }
+}

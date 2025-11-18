@@ -1,0 +1,73 @@
+{
+    "name": "root",
+    "metadata": {
+        "timer_format_version": "0.1.0",
+        "start_time_seconds": "1709131865",
+        "python_version": "3.9.5 (tags/v3.9.5:0a7dcbd, May  3 2021, 17:27:52) [MSC v.1928 64 bit (AMD64)]",
+        "command_line_arguments": "C:\\Users\\kardi\\Machine-Learning-2-\\venv\\Scripts\\mlagents-learn Config/AvoidGoal.yaml.txt --run-id=AvoidBrain/01",
+        "mlagents_version": "0.30.0",
+        "mlagents_envs_version": "0.30.0",
+        "communication_protocol_version": "1.5.0",
+        "pytorch_version": "2.2.0+cu118",
+        "numpy_version": "1.21.2",
+        "end_time_seconds": "1709131938"
+    },
+    "total": 72.7950415,
+    "count": 1,
+    "self": 10.00444079999999,
+    "children": {
+        "run_training.setup": {
+            "total": 0.12089149999999993,
+            "count": 1,
+            "self": 0.12089149999999993
+        },
+        "TrainerController.start_learning": {
+            "total": 62.66970920000001,
+            "count": 1,
+            "self": 0.000320500000000834,
+            "children": {
+                "TrainerController._reset_env": {
+                    "total": 8.174101,
+                    "count": 1,
+                    "self": 8.174101
+                },
+                "TrainerController.advance": {
+                    "total": 54.2434348,
+                    "count": 1,
+                    "self": 1.9899999998074236e-05,
+                    "children": {
+                        "env_step": {
+                            "total": 54.243414900000005,
+                            "count": 1,
+                            "self": 54.2433958,
+                            "children": {
+                                "SubprocessEnvManager._take_step": {
+                                    "total": 1.90999999993835e-05,
+                                    "count": 2,
+                                    "self": 1.90999999993835e-05
+                                }
+                            }
+                        }
+                    }
+                },
+                "trainer_threads": {
+                    "total": 1.1000000057492798e-06,
+                    "count": 1,
+                    "self": 1.1000000057492798e-06
+                },
+                "TrainerController._save_models": {
+                    "total": 0.2518517999999972,
+                    "count": 1,
+                    "self": 0.0011877999999967415,
+                    "children": {
+                        "RLTrainer._checkpoint": {
+                            "total": 0.25066400000000044,
+                            "count": 1,
+                            "self": 0.25066400000000044
+                        }
+                    }
+                }
+            }
+        }
+    }
+}

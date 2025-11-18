@@ -1,0 +1,29 @@
+{
+    "AvoidGoal": {
+        "checkpoints": [
+            {
+                "steps": 199813,
+                "file_path": "results\\AvoidBrain/04\\AvoidGoal\\AvoidGoal-199813.onnx",
+                "reward": null,
+                "creation_time": 1709133474.7915177,
+                "auxillary_file_paths": [
+                    "results\\AvoidBrain/04\\AvoidGoal\\AvoidGoal-199813.pt"
+                ]
+            }
+        ],
+        "final_checkpoint": {
+            "steps": 199813,
+            "file_path": "results\\AvoidBrain/04\\AvoidGoal.onnx",
+            "reward": null,
+            "creation_time": 1709133474.7915177,
+            "auxillary_file_paths": [
+                "results\\AvoidBrain/04\\AvoidGoal\\AvoidGoal-199813.pt"
+            ]
+        }
+    },
+    "metadata": {
+        "stats_format_version": "0.3.0",
+        "mlagents_version": "0.30.0",
+        "torch_version": "2.2.0+cu118"
+    }
+}
